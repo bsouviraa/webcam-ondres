@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29T12:04",
-  "temp_air": "12",
+  "updated": "2026-12-29T19:56",
+  "temp_air": "10",
   "meteo_picto": "cloud-sun",
   "meteo_label": "Couvert",
   "temp_eau": "NC",
   "vent_kmh": "6",
-  "vent_deg": "270",
-  "vent_cardinal": "O",
-  "uv": "1.5",
+  "vent_deg": "100",
+  "vent_cardinal": "E",
+  "uv": "2.0",
   "uv_label": "Faible",
   "lever": "08:38",
   "coucher": "17:37",
-  "houle_m": "2.52",
+  "houle_m": "2.4",
   "houle_periode": "12.2",
   "marees": [
     {
