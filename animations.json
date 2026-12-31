@@ -1,8 +1,6 @@
 {
-  "date": "31/12",
-  "items": [],
-  "tomorrow_date": "01/01",
-  "tomorrow_items": [
+  "date": "01/01",
+  "items": [
     {
       "heure": "09:30",
       "emoji": "🧘",
@@ -30,8 +28,8 @@
       "en": "Afghan Walk",
       "es": "Marcha Afgana",
       "lieu": "Rdv devant la réception",
-      "lieu_en": "Meeting in front of reception",
-      "lieu_es": "Cita frente a recepción"
+      "lieu_en": "Meeting in front of the reception",
+      "lieu_es": "Cita frente a la recepción"
     },
     {
       "heure": "15:00",
@@ -78,10 +76,23 @@
       "emoji": "🎭",
       "fr": "Soirée cinéma \"MIGRATION\"",
       "en": "Movie night \"MIGRATION\"",
-      "es": "Noche de cine \"MIGRACIÓN\"",
+      "es": "Noche de cine \"MIGRATION\"",
       "lieu": "Solarium de la piscine",
-      "lieu_en": "Pool solarium",
+      "lieu_en": "Swimming pool solarium",
       "lieu_es": "Solarium de la piscina"
+    }
+  ],
+  "tomorrow_date": "02/01",
+  "tomorrow_items": [
+    {
+      "heure": "18:00",
+      "emoji": "🧘",
+      "fr": "Yoga en forêt",
+      "en": "Yoga in the forest",
+      "es": "Yoga en el bosque",
+      "lieu": "Plateforme de yoga",
+      "lieu_en": "Yoga platform",
+      "lieu_es": "Plataforma de yoga"
     }
   ]
 }
