@@ -21,7 +21,7 @@
       "es": "Club Infantil",
       "lieu": "Cahute Kids Club",
       "lieu_en": "Kids Club Hut",
-      "lieu_es": "Cabaña Kids Club"
+      "lieu_es": "Cabaña Club Infantil"
     },
     {
       "heure": "10:30",
@@ -41,7 +41,7 @@
       "es": "Club Infantil",
       "lieu": "Cahute Kids Club",
       "lieu_en": "Kids Club Hut",
-      "lieu_es": "Cabaña Kids Club"
+      "lieu_es": "Cabaña Club Infantil"
     },
     {
       "heure": "16:00",
@@ -80,7 +80,7 @@
       "en": "Movie night \"MIGRATION\"",
       "es": "Noche de cine \"MIGRATION\"",
       "lieu": "Solarium de la piscine",
-      "lieu_en": "Pool solarium",
+      "lieu_en": "Swimming pool solarium",
       "lieu_es": "Solarium de la piscina"
     }
   ]
