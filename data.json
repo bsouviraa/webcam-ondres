@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-30T21:40",
+  "updated": "2026-12-31T01:57",
   "temp_air": "11",
   "meteo_picto": "cloud-sun",
-  "meteo_label": "Pluie legere",
+  "meteo_label": "Couvert",
   "temp_eau": "NC",
-  "vent_kmh": "15",
-  "vent_deg": "240",
+  "vent_kmh": "30",
+  "vent_deg": "250",
   "vent_cardinal": "OSO",
-  "uv": "1.8",
+  "uv": "1.6",
   "uv_label": "Faible",
   "lever": "08:38",
-  "coucher": "17:37",
-  "houle_m": "2.54",
-  "houle_periode": "9.7",
+  "coucher": "17:38",
+  "houle_m": "3.44",
+  "houle_periode": "8.7",
   "marees": [
     {
       "type": "Basse",
-      "heure": "02h47"
+      "heure": "03h44"
     },
     {
       "type": "Haute",
-      "heure": "09h14"
+      "heure": "10h14"
     },
     {
       "type": "Basse",
-      "heure": "15h26"
+      "heure": "16h26"
     },
     {
       "type": "Haute",
-      "heure": "21h54"
+      "heure": "22h59"
     }
   ],
-  "maree_coef": "67 / 61",
-  "maree_coef_am": "67",
-  "maree_coef_pm": "61",
+  "maree_coef": "55 / 51",
+  "maree_coef_am": "55",
+  "maree_coef_pm": "51",
   "drapeau": "nc",
   "surv_label": "Baignade non surveillee",
   "transports": {
