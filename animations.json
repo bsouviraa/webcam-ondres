@@ -19,7 +19,7 @@
       "es": "Club Infantil",
       "lieu": "Cahute Kids Club",
       "lieu_en": "Kids Club Hut",
-      "lieu_es": "Cabaña Kids Club"
+      "lieu_es": "Cabaña Club Infantil"
     },
     {
       "heure": "10:30",
@@ -28,8 +28,8 @@
       "en": "Afghan Walk",
       "es": "Marcha Afgana",
       "lieu": "Rdv devant la réception",
-      "lieu_en": "Meeting in front of the reception",
-      "lieu_es": "Cita frente a la recepción"
+      "lieu_en": "Meeting in front of reception",
+      "lieu_es": "Cita frente a recepción"
     },
     {
       "heure": "15:00",
@@ -39,7 +39,7 @@
       "es": "Club Infantil",
       "lieu": "Cahute Kids Club",
       "lieu_en": "Kids Club Hut",
-      "lieu_es": "Cabaña Kids Club"
+      "lieu_es": "Cabaña Club Infantil"
     },
     {
       "heure": "16:00",
@@ -78,7 +78,7 @@
       "en": "Movie night \"MIGRATION\"",
       "es": "Noche de cine \"MIGRATION\"",
       "lieu": "Solarium de la piscine",
-      "lieu_en": "Swimming pool solarium",
+      "lieu_en": "Pool solarium",
       "lieu_es": "Solarium de la piscina"
     }
   ],
@@ -88,7 +88,7 @@
       "heure": "18:00",
       "emoji": "🧘",
       "fr": "Yoga en forêt",
-      "en": "Yoga in the forest",
+      "en": "Forest yoga",
       "es": "Yoga en el bosque",
       "lieu": "Plateforme de yoga",
       "lieu_en": "Yoga platform",
