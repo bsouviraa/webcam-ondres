@@ -28,8 +28,8 @@
       "en": "Afghan Walk",
       "es": "Marcha Afgana",
       "lieu": "Rdv devant la réception",
-      "lieu_en": "Meeting in front of reception",
-      "lieu_es": "Cita frente a recepción"
+      "lieu_en": "Meeting in front of the reception",
+      "lieu_es": "Cita frente a la recepción"
     },
     {
       "heure": "15:00",
@@ -76,7 +76,7 @@
       "emoji": "🎭",
       "fr": "Soirée cinéma \"MIGRATION\"",
       "en": "Movie night \"MIGRATION\"",
-      "es": "Noche de cine \"MIGRATION\"",
+      "es": "Noche de cine \"MIGRACIÓN\"",
       "lieu": "Solarium de la piscine",
       "lieu_en": "Pool solarium",
       "lieu_es": "Solarium de la piscina"
